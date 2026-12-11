@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra. Adriana Coutinho | Direito de Família em Ribeirão Preto</title>
+<meta name="description" content="Dra. Adriana Alves Coutinho, advogada com 30 anos de advocacia. Direito de Família, Sucessões e Inventários, Civil, Empresarial e Consumidor. Escritórios em Ribeirão Preto e Porto Ferreira/SP.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --creme:#FAF6EF; --creme2:#F1EADB; --verde:#6E3440; --verde2:#8A4A58;
+  --dourado:#B08D3E; --dourado-claro:#E9D9AE; --texto:#2B2B2E; --suave:#5C5A54;
+  --branco:#FFFFFF; --linha:#E4DCC8; --zap:#1FA855;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;background:var(--creme);color:var(--texto);line-height:1.65}
+.wrap{max-width:1160px;margin:0 auto;padding-left:24px;padding-right:24px}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.18;color:var(--verde)}
+a{text-decoration:none}
+img{max-width:100%;display:block}
+header{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.96);border-bottom:1px solid var(--linha);backdrop-filter:blur(6px)}
+.hd{padding-top:14px;padding-bottom:14px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.mono{width:44px;height:44px;flex:0 0 44px;border-radius:12px;background:var(--verde);color:var(--dourado-claro);display:flex;align-items:center;justify-content:center;font-family:'Fraunces',Georgia,serif;font-size:18px;font-weight:700}
+.brand b{display:block;font-family:'Fraunces',Georgia,serif;font-size:18px;color:var(--verde);line-height:1.2}
+.brand .mono{display:flex;color:var(--dourado-claro)}
+.brand span{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dourado);font-weight:700}
+nav{display:flex;align-items:center;gap:26px}
+nav a{color:var(--texto);font-weight:600;font-size:15px}
+nav a:hover{color:var(--verde2)}
+.btn{display:inline-flex;align-items:center;gap:9px;background:var(--zap);color:#fff;font-weight:800;padding:13px 24px;border-radius:999px;font-size:15px;box-shadow:0 8px 20px rgba(31,168,85,.28);transition:transform .15s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;fill:#fff;flex:0 0 19px}
+.btn-linha{background:transparent;color:var(--verde);border:2px solid var(--verde);box-shadow:none}
+.menu-btn{display:none;background:var(--verde);color:#fff;border:0;border-radius:10px;padding:10px 16px;font-family:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.hero{padding:64px 0 56px;background:linear-gradient(180deg,var(--creme) 0%,var(--creme2) 100%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:52px;align-items:center}
+.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--dourado);font-weight:800;margin-bottom:16px}
+.hero h1{font-size:clamp(34px,4.6vw,54px);font-weight:600;margin-bottom:20px}
+.hero h1 em{font-style:italic;color:var(--dourado)}
+.hero p.lead{font-size:18px;color:var(--suave);max-width:540px;margin-bottom:28px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:30px}
+.provas{display:flex;gap:10px;flex-wrap:wrap}
+.provas span{background:var(--branco);border:1px solid var(--linha);border-radius:999px;padding:8px 16px;font-size:13px;font-weight:700;color:var(--verde)}
+.hero-foto{position:relative;max-width:440px;margin:0 auto;width:100%}
+.hero-foto-visual{position:relative}
+.hero-foto .arco{position:absolute;inset:6% 4% 0 4%;border-radius:999px 999px 28px 28px;background:linear-gradient(180deg,var(--verde2),var(--verde))}
+.hero-foto .anel{position:absolute;inset:2.5% 0 0 0;border-radius:999px 999px 32px 32px;border:2px solid var(--dourado);opacity:.55;pointer-events:none}
+.hero-foto img{position:relative;display:block;width:100%;height:auto;filter:drop-shadow(0 24px 34px rgba(110,52,64,.28))}
+.hero-cartao{margin-top:18px;background:var(--verde);color:var(--creme);border-radius:18px;padding:20px 24px}
+.hero-cartao p{font-family:'Fraunces',Georgia,serif;font-size:19px;font-style:italic;line-height:1.45}
+.hero-cartao small{display:block;margin-top:8px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--dourado-claro);font-weight:700}
+.dor{padding:64px 0 8px}
+.dor h2,.areas h2,.sobre h2,.contato h2,.como h2{font-size:clamp(28px,3.6vw,40px);font-weight:600;margin-bottom:14px}
+.sub{color:var(--suave);max-width:640px;margin-bottom:36px;font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--branco);border:1px solid var(--linha);border-radius:20px;padding:28px}
+.card .num{font-family:'Fraunces',Georgia,serif;color:var(--dourado);font-size:15px;font-weight:700;letter-spacing:.1em;margin-bottom:12px}
+.card h3{font-size:21px;margin-bottom:10px}
+.card p{color:var(--suave);font-size:15px}
+.areas{padding:64px 0}
+.area-linha{display:grid;grid-template-columns:70px 1fr 1.2fr;gap:20px;align-items:baseline;padding:24px 6px;border-top:1px solid var(--linha)}
+.area-linha:last-of-type{border-bottom:1px solid var(--linha)}
+.area-linha .n{font-family:'Fraunces',Georgia,serif;color:var(--dourado);font-weight:700;font-size:17px}
+.area-linha h3{font-size:23px}
+.area-linha p{color:var(--suave);font-size:15px}
+.areas-cta{margin-top:32px}
+.como{background:var(--creme2);padding:64px 0}
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.passo{background:var(--branco);border-radius:20px;padding:28px;border:1px solid var(--linha)}
+.passo .num{width:40px;height:40px;border-radius:50%;background:var(--verde);color:var(--dourado-claro);display:flex;align-items:center;justify-content:center;font-family:'Fraunces',Georgia,serif;font-weight:700;margin-bottom:16px}
+.passo h3{font-size:20px;margin-bottom:8px}
+.passo p{color:var(--suave);font-size:15px}
+.sobre{padding:72px 0}
+.sobre-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:52px;align-items:center}
+.sobre-foto img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 24px 24px;border:6px solid var(--branco);box-shadow:0 24px 50px rgba(110,52,64,.2)}
+.sobre p{color:var(--suave);margin-bottom:16px;font-size:16px}
+.checks{list-style:none;margin:22px 0 28px;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;align-items:flex-start;font-weight:600;font-size:15px}
+.checks li::before{content:"✓";flex:0 0 26px;width:26px;height:26px;border-radius:50%;background:var(--verde);color:var(--dourado-claro);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800}
+.dif{background:var(--verde);color:var(--creme);padding:64px 0}
+.dif h2{color:var(--creme);font-size:clamp(28px,3.6vw,40px);font-weight:600;margin-bottom:36px}
+.dif-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.dif-card{border:1px solid rgba(233,217,174,.35);border-radius:20px;padding:28px}
+.dif-card h3{color:var(--dourado-claro);font-size:21px;margin-bottom:10px}
+.dif-card p{color:#F0E2E4;font-size:15px}
+.cta-final{padding:72px 0;text-align:center}
+.cta-final h2{font-size:clamp(30px,4vw,44px);font-weight:600;max-width:720px;margin:0 auto 16px}
+.cta-final p{color:var(--suave);max-width:560px;margin:0 auto 30px;font-size:17px}
+.contato{padding:0 0 72px}
+.contato-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.info-lista{display:grid;gap:18px;margin-top:8px}
+.info-item{background:var(--branco);border:1px solid var(--linha);border-radius:16px;padding:20px 24px}
+.info-item small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dourado);font-weight:800;margin-bottom:5px}
+.info-item b{font-size:17px;color:var(--verde)}
+.info-item p{color:var(--suave);font-size:14px}
+form{background:var(--branco);border:1px solid var(--linha);border-radius:22px;padding:30px}
+form h3{font-size:23px;margin-bottom:6px}
+form>p{color:var(--suave);font-size:14px;margin-bottom:20px}
+label{display:block;font-weight:700;font-size:13px;margin:16px 0 6px;color:var(--verde)}
+input,select,textarea{width:100%;padding:13px 15px;border:1px solid var(--linha);border-radius:12px;font-family:inherit;font-size:15px;background:var(--creme);color:var(--texto)}
+textarea{resize:vertical;min-height:96px}
+form .btn{width:100%;justify-content:center;margin-top:22px;border:0;cursor:pointer;font-family:inherit}
+footer{background:var(--verde);color:#E8D5D9;padding:40px 0;font-size:14px}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer b{color:var(--creme);font-family:'Fraunces',Georgia,serif;font-size:17px}
+footer a{color:var(--dourado-claro);font-weight:700}
+.zap-float{position:fixed;right:20px;bottom:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:var(--zap);display:flex;align-items:center;justify-content:center;box-shadow:0 12px 28px rgba(31,168,85,.4)}
+.zap-float svg{width:30px;height:30px;fill:#fff}
+@media(max-width:900px){
+  .hero-grid,.sobre-grid,.contato-grid{grid-template-columns:1fr}
+  .cards,.passos,.dif-grid{grid-template-columns:1fr}
+  .area-linha{grid-template-columns:46px 1fr}
+  .area-linha p{grid-column:2}
+  nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--creme);flex-direction:column;align-items:flex-start;padding:18px 24px 24px;gap:16px;border-bottom:1px solid var(--linha)}
+  nav.aberto{display:flex}
+  .menu-btn{display:block}
+  .hd .btn{display:none}
+  .brand b{font-size:16px;white-space:normal}
+  .hero{padding:44px 0 40px}
+}
+.js .reveal,.js .reveal-grupo>*{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,.61,.36,1)}
+.js .reveal.visivel,.js .reveal-grupo.visivel>*{opacity:1;transform:none}
+.js .reveal-grupo.visivel>*:nth-child(2){transition-delay:.09s}
+.js .reveal-grupo.visivel>*:nth-child(3){transition-delay:.18s}
+.js .reveal-grupo.visivel>*:nth-child(4){transition-delay:.27s}
+.js .reveal-grupo.visivel>*:nth-child(5){transition-delay:.36s}
+@media (prefers-reduced-motion:reduce){
+  .js .reveal,.js .reveal-grupo>*{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#inicio">
+      <span class="mono">AC</span>
+      <span><b>Dra. Adriana Coutinho</b><span>Advocacia</span></span>
+    </a>
+    <nav id="nav">
+      <a href="#areas">Áreas de atuação</a>
+      <a href="#como">Como funciona</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn" href="https://wa.me/5519992031198?text=Ol%C3%A1%2C%20Dra.%20Adriana%2C%20tudo%20bem%3F%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener"><svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7.1L4.6 28l6.2-1.6c1.6.9 3.4 1.3 5.2 1.3 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.7c-1.6 0-3.2-.4-4.6-1.3l-.3-.2-3.4.9.9-3.3-.2-.3c-1-1.5-1.5-3.2-1.5-5C6.9 10.6 11 6.6 16 6.6s9.1 4 9.1 8.9-4.1 9.2-9.1 9.2zm5-6.9c-.3-.1-1.6-.8-1.9-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-2.9-1.4-4.8-2.6-6.7-5.9-.5-.9.5-1.7 1.3-2.6.2-.2.1-.5 0-.7l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.9.9-1.1 2.1-.2 3.9 1.1 2.2 2.5 3.9 4.2 5.3 2.1 1.8 3.9 2.4 5.3 2.6.6.1 1.2.1 1.6-.1.5-.2 1.6-.7 1.8-1.3.2-.6.2-1.2.1-1.3 0-.1-.2-.2-.5-.3z"/></svg>Falar no WhatsApp</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">☰ Menu</button>
+  </div>
+</header>
+
+<main id="inicio">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Família · Sucessões · Civil · Ribeirão Preto e Porto Ferreira/SP</p>
+      <h1>Trinta anos de advocacia ao lado da <em>sua família.</em></h1>
+      <p class="lead">Sou a Dra. Adriana Alves Coutinho. Atuo com Direito de Família, Sucessões e Inventários, Civil, Empresarial e Consumidor, com escritórios em Ribeirão Preto e Porto Ferreira e explicação clara em cada etapa do seu caso.</p>
+      <div class="hero-ctas">
+        <a class="btn" href="https://wa.me/5519992031198?text=Ol%C3%A1%2C%20Dra.%20Adriana%2C%20tudo%20bem%3F%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener"><svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7.1L4.6 28l6.2-1.6c1.6.9 3.4 1.3 5.2 1.3 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.7c-1.6 0-3.2-.4-4.6-1.3l-.3-.2-3.4.9.9-3.3-.2-.3c-1-1.5-1.5-3.2-1.5-5C6.9 10.6 11 6.6 16 6.6s9.1 4 9.1 8.9-4.1 9.2-9.1 9.2zm5-6.9c-.3-.1-1.6-.8-1.9-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-2.9-1.4-4.8-2.6-6.7-5.9-.5-.9.5-1.7 1.3-2.6.2-.2.1-.5 0-.7l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.9.9-1.1 2.1-.2 3.9 1.1 2.2 2.5 3.9 4.2 5.3 2.1 1.8 3.9 2.4 5.3 2.6.6.1 1.2.1 1.6-.1.5-.2 1.6-.7 1.8-1.3.2-.6.2-1.2.1-1.3 0-.1-.2-.2-.5-.3z"/></svg>Conversar no WhatsApp</a>
+        <a class="btn btn-linha" href="#areas">Ver áreas de atuação</a>
+      </div>
+      <div class="provas">
+        <span>30 anos de advocacia</span>
+        <span>Escritórios em Ribeirão Preto e Porto Ferreira</span>
+        <span>Nova unidade inaugurada em 2026</span>
+      </div>
+    </div>
+    <div class="hero-foto reveal">
+      <div class="hero-foto-visual">
+        <div class="arco" aria-hidden="true"></div>
+        <div class="anel" aria-hidden="true"></div>
+        <img src="foto-recortada.svg" alt="Dra. Adriana Alves Coutinho, advogada em Ribeirão Preto" width="720" height="960">
+      </div>
+      <div class="hero-cartao">
+        <p>Experiência de três décadas, com atendimento próximo e linguagem que você entende.</p>
+        <small>Dra. Adriana Alves Coutinho</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dor">
+  <div class="wrap">
+    <p class="eyebrow">Você se reconhece aqui?</p>
+    <h2 class="reveal">Momento difícil pede orientação segura, sem enrolação.</h2>
+    <p class="sub">Divórcio, inventário parado ou cobrança injusta: cada caso tem prazo e caminho próprio. A conversa certa, na hora certa, evita prejuízo e desgaste.</p>
+    <div class="cards reveal-grupo">
+      <div class="card">
+        <p class="num">01</p>
+        <h3>Família em transição</h3>
+        <p>Divórcio, guarda e pensão mexem com a vida inteira. Acordo bem feito ou processo bem conduzido fazem diferença no resultado e na sua tranquilidade.</p>
+      </div>
+      <div class="card">
+        <p class="num">02</p>
+        <h3>Herança e inventário</h3>
+        <p>Bens parados, herdeiros em desacordo e documentos faltando travam a partilha. Com condução experiente, o inventário anda.</p>
+      </div>
+      <div class="card">
+        <p class="num">03</p>
+        <h3>Contrato e cobrança</h3>
+        <p>Contrato mal feito, cobrança indevida ou empresa exposta a risco: orientação preventiva custa menos que o litígio.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="areas" id="areas">
+  <div class="wrap">
+    <p class="eyebrow">Áreas de atuação</p>
+    <h2 class="reveal">Em que posso ajudar você</h2>
+    <p class="sub">Atuação ampla, construída em 30 anos de prática, para você resolver tudo com quem já conhece o caminho.</p>
+    <div class="area-linha reveal">
+      <span class="n">01</span>
+      <h3>Família</h3>
+      <p>Divórcio, guarda, pensão alimentícia, união estável e acordos familiares conduzidos com escuta e firmeza.</p>
+    </div>
+    <div class="area-linha reveal">
+      <span class="n">02</span>
+      <h3>Sucessões e Inventários</h3>
+      <p>Inventário, partilha e organização da herança com clareza sobre prazos, custos e documentos.</p>
+    </div>
+    <div class="area-linha reveal">
+      <span class="n">03</span>
+      <h3>Civil</h3>
+      <p>Contratos, cobranças, indenizações e conflitos do dia a dia resolvidos com estratégia.</p>
+    </div>
+    <div class="area-linha reveal">
+      <span class="n">04</span>
+      <h3>Empresarial</h3>
+      <p>Apoio jurídico para a sua empresa nas decisões e nos contratos que sustentam o negócio.</p>
+    </div>
+    <div class="area-linha reveal">
+      <span class="n">05</span>
+      <h3>Consumidor</h3>
+      <p>Cobrança indevida, produto com defeito e serviço mal prestado: os seus direitos defendidos.</p>
+    </div>
+    <div class="areas-cta reveal">
+      <a class="btn" href="https://wa.me/5519992031198?text=Ol%C3%A1%2C%20Dra.%20Adriana%2C%20tudo%20bem%3F%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener"><svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7.1L4.6 28l6.2-1.6c1.6.9 3.4 1.3 5.2 1.3 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.7c-1.6 0-3.2-.4-4.6-1.3l-.3-.2-3.4.9.9-3.3-.2-.3c-1-1.5-1.5-3.2-1.5-5C6.9 10.6 11 6.6 16 6.6s9.1 4 9.1 8.9-4.1 9.2-9.1 9.2zm5-6.9c-.3-.1-1.6-.8-1.9-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-2.9-1.4-4.8-2.6-6.7-5.9-.5-.9.5-1.7 1.3-2.6.2-.2.1-.5 0-.7l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.9.9-1.1 2.1-.2 3.9 1.1 2.2 2.5 3.9 4.2 5.3 2.1 1.8 3.9 2.4 5.3 2.6.6.1 1.2.1 1.6-.1.5-.2 1.6-.7 1.8-1.3.2-.6.2-1.2.1-1.3 0-.1-.2-.2-.5-.3z"/></svg>Perguntar sobre o meu caso</a>
+    </div>
+  </div>
+</section>
+
+<section class="como" id="como">
+  <div class="wrap">
+    <p class="eyebrow">Como funciona</p>
+    <h2 class="reveal">Simples, do primeiro contato à solução</h2>
+    <div class="passos reveal-grupo">
+      <div class="passo">
+        <span class="num">1</span>
+        <h3>Conversa inicial</h3>
+        <p>Você chama no WhatsApp e conta o seu caso. A resposta vem com os próximos passos, sem compromisso.</p>
+      </div>
+      <div class="passo">
+        <span class="num">2</span>
+        <h3>Análise e estratégia</h3>
+        <p>Documentos e prazos avaliados com calma. Você entende as opções, os riscos e o caminho recomendado.</p>
+      </div>
+      <div class="passo">
+        <span class="num">3</span>
+        <h3>Condução do caso</h3>
+        <p>Acordo ou processo conduzidos com acompanhamento próximo, em Ribeirão Preto ou Porto Ferreira.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sobre" id="sobre">
+  <div class="wrap sobre-grid">
+    <div class="sobre-foto reveal">
+      <img src="foto-adriana.svg" alt="Retrato da Dra. Adriana Alves Coutinho" width="720" height="960">
+    </div>
+    <div>
+      <p class="eyebrow">Sobre</p>
+      <h2 class="reveal">Olá, sou a Dra. Adriana Coutinho.</h2>
+      <p>São 30 anos de advocacia dedicados a famílias, empresas e consumidores da nossa região. Em 2026, realizei um sonho antigo e inaugurei o escritório próprio em Ribeirão Preto, somando à unidade de Porto Ferreira.</p>
+      <p>Acredito que bom atendimento jurídico combina experiência, escuta e explicação clara: você sempre sabe onde o seu caso está e qual é o próximo passo.</p>
+      <ul class="checks">
+        <li>30 anos de advocacia, desde a formatura em 1993</li>
+        <li>Unidade Ribeirão Preto: R. Laguna, 934, Jardim Paulista</li>
+        <li>Unidade Porto Ferreira: R. Francisco Prado, 1011, Centro</li>
+        <li>Família, Sucessões e Inventários, Civil, Empresarial e Consumidor</li>
+      </ul>
+      <a class="btn" href="https://wa.me/5519992031198?text=Ol%C3%A1%2C%20Dra.%20Adriana%2C%20tudo%20bem%3F%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener"><svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7.1L4.6 28l6.2-1.6c1.6.9 3.4 1.3 5.2 1.3 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.7c-1.6 0-3.2-.4-4.6-1.3l-.3-.2-3.4.9.9-3.3-.2-.3c-1-1.5-1.5-3.2-1.5-5C6.9 10.6 11 6.6 16 6.6s9.1 4 9.1 8.9-4.1 9.2-9.1 9.2zm5-6.9c-.3-.1-1.6-.8-1.9-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-2.9-1.4-4.8-2.6-6.7-5.9-.5-.9.5-1.7 1.3-2.6.2-.2.1-.5 0-.7l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.9.9-1.1 2.1-.2 3.9 1.1 2.2 2.5 3.9 4.2 5.3 2.1 1.8 3.9 2.4 5.3 2.6.6.1 1.2.1 1.6-.1.5-.2 1.6-.7 1.8-1.3.2-.6.2-1.2.1-1.3 0-.1-.2-.2-.5-.3z"/></svg>Conversar com a Dra. Adriana</a>
+    </div>
+  </div>
+</section>
+
+<section class="dif">
+  <div class="wrap">
+    <p class="eyebrow">Diferenciais</p>
+    <h2 class="reveal">Por que confiar o seu caso aqui</h2>
+    <div class="dif-grid reveal-grupo">
+      <div class="dif-card">
+        <h3>Experiência que conta</h3>
+        <p>Três décadas de prática significam repertório para antecipar problemas e encurtar caminhos.</p>
+      </div>
+      <div class="dif-card">
+        <h3>Duas unidades</h3>
+        <p>Escritórios em Ribeirão Preto e Porto Ferreira para atender você perto de onde a sua vida acontece.</p>
+      </div>
+      <div class="dif-card">
+        <h3>Atendimento próximo</h3>
+        <p>Você fala direto com a advogada do seu caso, com retorno claro pelo WhatsApp.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-final reveal">
+  <div class="wrap">
+    <h2>O seu caso merece a experiência de quem já viu de tudo um pouco.</h2>
+    <p>Chame no WhatsApp e conte a sua situação. A primeira conversa é sem compromisso.</p>
+    <a class="btn" href="https://wa.me/5519992031198?text=Ol%C3%A1%2C%20Dra.%20Adriana%2C%20tudo%20bem%3F%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener"><svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7.1L4.6 28l6.2-1.6c1.6.9 3.4 1.3 5.2 1.3 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.7c-1.6 0-3.2-.4-4.6-1.3l-.3-.2-3.4.9.9-3.3-.2-.3c-1-1.5-1.5-3.2-1.5-5C6.9 10.6 11 6.6 16 6.6s9.1 4 9.1 8.9-4.1 9.2-9.1 9.2zm5-6.9c-.3-.1-1.6-.8-1.9-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-2.9-1.4-4.8-2.6-6.7-5.9-.5-.9.5-1.7 1.3-2.6.2-.2.1-.5 0-.7l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.9.9-1.1 2.1-.2 3.9 1.1 2.2 2.5 3.9 4.2 5.3 2.1 1.8 3.9 2.4 5.3 2.6.6.1 1.2.1 1.6-.1.5-.2 1.6-.7 1.8-1.3.2-.6.2-1.2.1-1.3 0-.1-.2-.2-.5-.3z"/></svg>Chamar no WhatsApp</a>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="wrap">
+    <p class="eyebrow">Contato</p>
+    <h2 class="reveal">Fale com a Dra. Adriana</h2>
+    <p class="sub">Preencha o formulário e a mensagem chega organizada no WhatsApp do escritório, ou chame direto nos botões da página.</p>
+    <div class="contato-grid">
+      <div class="info-lista reveal-grupo">
+        <div class="info-item">
+          <small>WhatsApp</small>
+          <b>(19) 99203-1198</b>
+          <p>Resposta em horário comercial.</p>
+        </div>
+        <div class="info-item">
+          <small>Unidade Ribeirão Preto</small>
+          <b>R. Laguna, 934, Jardim Paulista</b>
+          <p>Escritório próprio inaugurado em 2026.</p>
+        </div>
+        <div class="info-item">
+          <small>Unidade Porto Ferreira</small>
+          <b>R. Francisco Prado, 1011, Centro</b>
+          <p>Atendimento presencial com agendamento pelo WhatsApp.</p>
+        </div>
+        <div class="info-item">
+          <small>Instagram</small>
+          <b>@advocaciacoutinho_</b>
+          <p>Conteúdo e bastidores do escritório.</p>
+        </div>
+      </div>
+      <form id="formContato" class="reveal">
+        <h3>Conte o seu caso</h3>
+        <p>Leva menos de um minuto e a conversa já começa organizada.</p>
+        <label for="nome">Seu nome</label>
+        <input id="nome" name="nome" type="text" placeholder="Como posso te chamar?" autocomplete="name">
+        <label for="assunto">Assunto</label>
+        <select id="assunto" name="assunto">
+          <option>Família</option>
+          <option>Sucessões e Inventários</option>
+          <option>Civil</option>
+          <option>Empresarial</option>
+          <option>Consumidor</option>
+          <option>Outro assunto</option>
+        </select>
+        <label for="unidade">Unidade preferida</label>
+        <select id="unidade" name="unidade">
+          <option>Ribeirão Preto</option>
+          <option>Porto Ferreira</option>
+          <option>Ainda não sei</option>
+        </select>
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" placeholder="Conte resumidamente a sua situação"></textarea>
+        <button class="btn" type="submit"><svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7.1L4.6 28l6.2-1.6c1.6.9 3.4 1.3 5.2 1.3 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.7c-1.6 0-3.2-.4-4.6-1.3l-.3-.2-3.4.9.9-3.3-.2-.3c-1-1.5-1.5-3.2-1.5-5C6.9 10.6 11 6.6 16 6.6s9.1 4 9.1 8.9-4.1 9.2-9.1 9.2zm5-6.9c-.3-.1-1.6-.8-1.9-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-2.9-1.4-4.8-2.6-6.7-5.9-.5-.9.5-1.7 1.3-2.6.2-.2.1-.5 0-.7l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.9.9-1.1 2.1-.2 3.9 1.1 2.2 2.5 3.9 4.2 5.3 2.1 1.8 3.9 2.4 5.3 2.6.6.1 1.2.1 1.6-.1.5-.2 1.6-.7 1.8-1.3.2-.6.2-1.2.1-1.3 0-.1-.2-.2-.5-.3z"/></svg>Enviar pelo WhatsApp</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <b>Dra. Adriana Coutinho</b>
+      <p>Advocacia em Ribeirão Preto e Porto Ferreira/SP · 30 anos de experiência</p>
+    </div>
+    <p><a href="https://wa.me/5519992031198?text=Ol%C3%A1%2C%20Dra.%20Adriana%2C%20tudo%20bem%3F%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">WhatsApp (19) 99203-1198</a> · <a href="https://www.instagram.com/advocaciacoutinho_/" target="_blank" rel="noopener">@advocaciacoutinho_</a></p>
+  </div>
+</footer>
+
+<a class="zap-float" href="https://wa.me/5519992031198?text=Ol%C3%A1%2C%20Dra.%20Adriana%2C%20tudo%20bem%3F%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20conversar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7.1L4.6 28l6.2-1.6c1.6.9 3.4 1.3 5.2 1.3 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.7c-1.6 0-3.2-.4-4.6-1.3l-.3-.2-3.4.9.9-3.3-.2-.3c-1-1.5-1.5-3.2-1.5-5C6.9 10.6 11 6.6 16 6.6s9.1 4 9.1 8.9-4.1 9.2-9.1 9.2zm5-6.9c-.3-.1-1.6-.8-1.9-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-2.9-1.4-4.8-2.6-6.7-5.9-.5-.9.5-1.7 1.3-2.6.2-.2.1-.5 0-.7l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.9.9-1.1 2.1-.2 3.9 1.1 2.2 2.5 3.9 4.2 5.3 2.1 1.8 3.9 2.4 5.3 2.6.6.1 1.2.1 1.6-.1.5-.2 1.6-.7 1.8-1.3.2-.6.2-1.2.1-1.3 0-.1-.2-.2-.5-.3z"/></svg></a>
+
+<script>
+(function(){
+  var btn=document.getElementById('menuBtn'),nav=document.getElementById('nav');
+  if(btn&&nav){btn.addEventListener('click',function(){nav.classList.toggle('aberto');});}
+  var form=document.getElementById('formContato');
+  if(form){form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var nome=document.getElementById('nome').value.trim();
+    var assunto=document.getElementById('assunto').value;
+    var unidade=document.getElementById('unidade').value;
+    var mensagem=document.getElementById('mensagem').value.trim();
+    var texto='Olá, Dra. Adriana, tudo bem? Vim pelo seu site.';
+    if(nome)texto+='\nNome: '+nome;
+    texto+='\nAssunto: '+assunto;
+    texto+='\nUnidade preferida: '+unidade;
+    if(mensagem)texto+='\nMensagem: '+mensagem;
+    window.open('https://wa.me/5519992031198?text='+encodeURIComponent(texto),'_blank');
+  });}
+  var alvos=document.querySelectorAll('.reveal,.reveal-grupo');
+  function mostrarTudo(){alvos.forEach(function(el){el.classList.add('visivel');});}
+  if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){mostrarTudo();return;}
+  var io=new IntersectionObserver(function(entradas){
+    entradas.forEach(function(en){if(en.isIntersecting){en.target.classList.add('visivel');io.unobserve(en.target);}});
+  },{threshold:.12});
+  alvos.forEach(function(el){io.observe(el);});
+  setTimeout(mostrarTudo,3500);
+})();
+</script>
+</body>
+</html>
